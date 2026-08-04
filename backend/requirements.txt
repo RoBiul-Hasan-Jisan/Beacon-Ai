@@ -10,7 +10,7 @@ lightgbm==4.7.*
 catboost==1.2.*
 
 # Class imbalance handling
-imbalanced-learn==0.12.*
+imbalanced-learn==0.14.*
 
 # Hyperparameter tuning
 optuna==4.9.*
