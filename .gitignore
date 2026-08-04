@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+backend/.env
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Generated reports
+backend/reports/*.pdf
+
+# OS
+.DS_Store
