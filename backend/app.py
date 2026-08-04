@@ -37,19 +37,24 @@ from explainability import ExplainabilityEngine, FEATURE_DESCRIPTIONS  # noqa: E
 from recommendations import generate_recommendations  # noqa: E402
 from pdf_report import build_pdf_report  # noqa: E402
 
+
 # ---------------------------------------------------------------------------
 # App & logging setup
 # ---------------------------------------------------------------------------
+LOG_LEVEL = os.environ.get("LOG_LEVEL", "INFO").upper()
+
 logging.basicConfig(
-    level=os.environ.get("LOG_LEVEL", "INFO"),
+    level=getattr(logging, LOG_LEVEL, logging.INFO),
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
 )
 logger = logging.getLogger("student_success_api")
 
 app = Flask(__name__)
 app.config["JSON_SORT_KEYS"] = False
-app.secret_key = os.environ.get("FLASK_SECRET_KEY", "dev-secret-key-change-in-production")
-
+app.secret_key = os.environ.get(
+    "FLASK_SECRET_KEY",
+    "dev-secret-key-change-in-production"
+)
 # CORS: restrict to the configured frontend origin(s) in production.
 FRONTEND_ORIGINS = os.environ.get("FRONTEND_ORIGIN", "http://localhost:3000").split(",")
 CORS(app, resources={r"/api/*": {"origins": FRONTEND_ORIGINS}}, supports_credentials=False)
