@@ -56,7 +56,7 @@ app.secret_key = os.environ.get(
     "dev-secret-key-change-in-production"
 )
 # CORS: restrict to the configured frontend origin(s) in production.
-FRONTEND_ORIGINS = os.environ.get("FRONTEND_ORIGIN", "http://localhost:3000").split(",")
+FRONTEND_ORIGINS = os.environ.get("FRONTEND_ORIGIN", "https://beacon-ai-pi.vercel.app/").split(",")
 CORS(app, resources={r"/api/*": {"origins": FRONTEND_ORIGINS}}, supports_credentials=False)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
