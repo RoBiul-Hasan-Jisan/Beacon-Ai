@@ -30,3 +30,6 @@ reportlab==4.*
 
 # Utilities
 joblib==1.4.*
+
+# Build compatibility
+PyYAML==6.0.2
