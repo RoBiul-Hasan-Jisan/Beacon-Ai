@@ -1,0 +1,32 @@
+# Core data science
+pandas==2.2.*
+numpy==1.26.*
+scikit-learn==1.8.*
+scipy==1.13.*
+
+# Gradient boosting model families
+xgboost==3.3.*
+lightgbm==4.7.*
+catboost==1.2.*
+
+# Class imbalance handling
+imbalanced-learn==0.12.*
+
+# Hyperparameter tuning
+optuna==4.9.*
+
+# Explainability
+shap==0.52.*
+
+# Web application
+Flask==3.1.*
+Werkzeug==3.*
+Flask-Cors==5.*
+gunicorn==22.*
+python-dotenv==1.*
+
+# PDF report generation
+reportlab==4.*
+
+# Utilities
+joblib==1.4.*

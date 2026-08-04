@@ -1,0 +1,29 @@
+{
+  "best_model_name": "LightGBM",
+  "all_models_ranked": [
+    "LightGBM",
+    "XGBoost",
+    "LogisticRegression",
+    "CatBoost",
+    "RandomForest",
+    "MLP"
+  ],
+  "n_features": 36,
+  "class_names": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "trained_at": "2026-08-03 18:34:03",
+  "dataset_shape": [
+    4424,
+    37
+  ],
+  "test_set_size": 885,
+  "best_model_test_metrics_summary": {
+    "accuracy": 0.768361581920904,
+    "f1_macro": 0.710543524866289,
+    "roc_auc_ovr_macro": 0.8866427382595946,
+    "mcc": 0.618899371026244
+  }
+}
