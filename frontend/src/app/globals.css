@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #16233F;
+  --ink-2: #1B2A4A;
+  --paper: #F6F3EC;
+  --paper-card: #FFFFFF;
+  --brass: #B08D57;
+  --brass-light: #D8BD8C;
+  --teal: #0F8B8D;
+  --danger: #C0392B;
+  --danger-bg: #FBEAE8;
+  --warning: #B9770E;
+  --warning-bg: #FCF3E3;
+  --success: #1E8449;
+  --success-bg: #E8F6ED;
+  --line: #E4DFD3;
+  --text-main: #23283A;
+  --text-muted: #6B6558;
+  --background: var(--paper);
+  --foreground: var(--text-main);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-paper: var(--paper);
+  --color-paper-card: var(--paper-card);
+  --color-brass: var(--brass);
+  --color-brass-light: var(--brass-light);
+  --color-teal: var(--teal);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-line: var(--line);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-display: "Fraunces", Georgia, "Iowan Old Style", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: var(--font-display), serif; }
+.font-data { font-family: var(--font-data), monospace; }
+
