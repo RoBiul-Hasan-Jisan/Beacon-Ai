@@ -1,0 +1,10 @@
+[33mbba9b52[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m chore: add Docker configuration and environment templates
+[33mb8d79b7[m Create README.md
+[33mecc1f12[m feat: implement Beacon AI backend API and ML prediction service
+[33m3074446[m Update app.py
+[33mb12ac9b[m Update requirements.txt
+[33m01aee85[m Update requirements.txt
+[33md42040d[m Update Dockerfile
+[33m83eaac5[m Update requirements.txt
+[33mcd50c2c[m feat: implement Beacon AI backend API and ML prediction service
+[33m9afbd92[m feat: initial Beacon AI frontend implementation
